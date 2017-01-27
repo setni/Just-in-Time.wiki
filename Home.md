@@ -6,7 +6,7 @@ JSONP SDK to query avalaible API from a full HTML-JS application.<br>
 
 ##prototype GeneriqueSDK()
 
-###public void setApiKey(_string_ apikey)
+###public void setApiKey(_string_ apikey, _string_ apikeyPar = "apikey")
 
 Set the key of the api you are using.<br>
 
