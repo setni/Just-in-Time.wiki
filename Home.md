@@ -1,8 +1,13 @@
 Welcome to the Just-in-Time wiki!
 
+<br>
+
 #Generic SDK
 
 JSONP SDK to query avalaible API from a full HTML-JS application.<br>
+@Copyright Thomas Dupont.<br>
+
+Usage for data analysis.<br>
 
 ##prototype GeneriqueSDK()
 
